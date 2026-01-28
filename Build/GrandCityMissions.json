@@ -1,0 +1,17 @@
+{
+"companyName": "Innoment Games LTD STI",
+"productName": "Grand City Missions",
+"productVersion": "1.0",
+"dataUrl": "GrandCityMissions.data.unityweb",
+"wasmCodeUrl": "GrandCityMissions.wasm.code.unityweb",
+"wasmFrameworkUrl": "GrandCityMissions.wasm.framework.unityweb",
+"graphicsAPI": ["WebGL 2.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"backgroundUrl": "GrandCityMissions.jpg",
+"splashScreenStyle": "Dark",
+"backgroundColor": "#FFFFFF",
+"cacheControl": {"default": "must-revalidate"},
+"developmentBuild": false,
+"multithreading": false,
+"unityVersion": "2019.4.17f1"
+}
